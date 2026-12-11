@@ -1,5 +1,5 @@
 ###
-# EXERCICIS - JSON
+# EXERCICIS - JSON programacio
 # Fes servir json i fitxers temporals amb codificació UTF-8.
 ###
 
