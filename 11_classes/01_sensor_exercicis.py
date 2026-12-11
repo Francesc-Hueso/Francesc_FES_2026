@@ -1,5 +1,5 @@
 ###
-# EXERCICIS - Classes i objectes
+# EXERCICIS - Classes i objectes informatics
 # Implementa les activitats en aquest fitxer. Treballa amb dades simulades.
 # Els exercicis 1-3 construeixen progressivament la mateixa classe Sensor.
 ###
